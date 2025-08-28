@@ -1,0 +1,8 @@
+Thoughts going in to 7/13
+ - Condition number experiment on mgf?
+ - ways to determine number of cgf points needed?
+ - get problems that arent odd/even...
+
+7/14
+    - symlog to transform inputs?
+    - 
